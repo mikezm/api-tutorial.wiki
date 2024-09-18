@@ -21,7 +21,7 @@ sudo apt install python3.12 -y
 
 ## Installing virtualenv
 #### MAC
-Use Homebrew to install:
+Use [Homebrew](https://brew.sh/) to install:
 ```bash
 brew install virtualenv
 ```
